@@ -6,6 +6,7 @@ _Seemingly Finished:_
 
 _Glitchy, but working on:_
 * Making going to the Nether similar/same to in Vanilla
+* Fixing cactus growth
 
 _Planned:_
 * Adding various types of trees, similar to those in the Trees_Ideas world on MineKhan marketplace.
