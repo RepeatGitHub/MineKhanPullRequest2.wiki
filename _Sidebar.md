@@ -4,6 +4,6 @@
 
 **Recent Changelogs**
 
-[4/6/22](https://github.com/RepeatGitHub/MineKhanPullRequest2/wiki/Changelog-4-6-22)
+[4/6/22 Changelog](https://github.com/RepeatGitHub/MineKhanPullRequest2/wiki/Changelog-4-6-22)
 
-[4/5/22](https://github.com/RepeatGitHub/MineKhanPullRequest2/wiki/Changelog-4-5-22)
+[4/5/22 Changelog](https://github.com/RepeatGitHub/MineKhanPullRequest2/wiki/Changelog-4-5-22)
