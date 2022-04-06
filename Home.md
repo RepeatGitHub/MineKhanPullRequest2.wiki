@@ -4,4 +4,4 @@ This place is mainly for where I post updates on my pull request, since the thin
 
 To get started, you can look through the different pages on the sidebar. Enjoy looking around!
 
-- Repeat, that MineKhan enjoyer who loves coding and modifying the game.
+-Repeat, that MineKhan enjoyer who loves coding and modifying the game.
