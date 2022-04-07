@@ -2,7 +2,7 @@ These may not entail all the changes, but here are some:
 
 _Seemingly Finished:_
 * Re-adding Stone Pickaxe recipe
-* Fixing Red Bed recipe
+* Fixing Red Bed recipe (and adding new recipes for plank types)
 * Adding Yellow Dye
 * Making string/wool obtainable in survival (string can be found by breaking birch leaves instead of apples)
 * Changing loot tables of different leaves (instead of apples: birch- string; spruce- snowballs; jungle- vines; dark oak- red/brown mushrooms)
